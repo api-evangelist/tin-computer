@@ -1,4 +1,4 @@
-# tin-computer
+# Tin Computer
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tin-computer is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tin.computer/
+Tin Computer is a growth‑experimentation platform for B2B startups, offering SEO, AI‑search, LinkedIn outreach, outbound campaigns, paid‑ads, podcast & press strategies, event planning, website analytics, and comprehensive go‑to‑market plans. The service helps founders and marketers design, run, and measure experiments to accelerate revenue, leveraging AI tools and data‑driven insights. Based in San Francisco, Tin Computer partners with founders to build scalable growth engines across multiple channels.
+
+**Areas:** Growth · Marketing · B2B · AI · Startup
+
+## Tin Computer on APIs.io
+
+Everything profiled for Tin Computer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tin-computer/](https://apis.io/providers/tin-computer/)** — or go straight to one of the APIs or properties below.
+
+### APIs (20)
+
+- [Tin Computer Auth API](https://apis.io/apis/tin-computer/tin-computer-auth-api/) — The Auth API from Tin Computer — 1 operation(s) for auth.
+- [Tin Computer Billing API](https://apis.io/apis/tin-computer/tin-computer-billing-api/) — The Billing API from Tin Computer — 1 operation(s) for billing.
+- [Tin Computer Chat API](https://apis.io/apis/tin-computer/tin-computer-chat-api/) — The Chat API from Tin Computer — 1 operation(s) for chat.
+- [Tin Computer Connection Extension API](https://apis.io/apis/tin-computer/tin-computer-connection-extension-api/) — The Connection Extension API from Tin Computer — 1 operation(s) for connection extension.
+- [Tin Computer Decisions API](https://apis.io/apis/tin-computer/tin-computer-decisions-api/) — The Decisions API from Tin Computer — 1 operation(s) for decisions.
+- [Tin Computer Events API](https://apis.io/apis/tin-computer/tin-computer-events-api/) — The Events API from Tin Computer — 1 operation(s) for events.
+- [Tin Computer File Uploads API](https://apis.io/apis/tin-computer/tin-computer-file-uploads-api/) — The File Uploads API from Tin Computer — 1 operation(s) for file uploads.
+- [Tin Computer Film Uploads API](https://apis.io/apis/tin-computer/tin-computer-film-uploads-api/) — The Film Uploads API from Tin Computer — 1 operation(s) for film uploads.
+- [Tin Computer Healthz API](https://apis.io/apis/tin-computer/tin-computer-healthz-api/) — The Healthz API from Tin Computer — 1 operation(s) for healthz.
+- [Tin Computer Integrations API](https://apis.io/apis/tin-computer/tin-computer-integrations-api/) — The Integrations API from Tin Computer — 8 operation(s) for integrations.
+- [Tin Computer Invitations API](https://apis.io/apis/tin-computer/tin-computer-invitations-api/) — The Invitations API from Tin Computer — 1 operation(s) for invitations.
+- [Tin Computer Outreach API](https://apis.io/apis/tin-computer/tin-computer-outreach-api/) — The Outreach API from Tin Computer — 5 operation(s) for outreach.
+- [Tin Computer Paid Ads API](https://apis.io/apis/tin-computer/tin-computer-paid-ads-api/) — The Paid Ads API from Tin Computer — 2 operation(s) for paid ads.
+- [Tin Computer Projects API](https://apis.io/apis/tin-computer/tin-computer-projects-api/) — The Projects API from Tin Computer — 122 operation(s) for projects.
+- [Tin Computer Public API](https://apis.io/apis/tin-computer/tin-computer-public-api/) — The Public API from Tin Computer — 1 operation(s) for public.
+- [Tin Computer Runs API](https://apis.io/apis/tin-computer/tin-computer-runs-api/) — The Runs API from Tin Computer — 1 operation(s) for runs.
+- [Tin Computer Tasks API](https://apis.io/apis/tin-computer/tin-computer-tasks-api/) — The Tasks API from Tin Computer — 8 operation(s) for tasks.
+- [Tin Computer Webhooks API](https://apis.io/apis/tin-computer/tin-computer-webhooks-api/) — The Webhooks API from Tin Computer — 2 operation(s) for webhooks.
+- [Tin Computer Workflows API](https://apis.io/apis/tin-computer/tin-computer-workflows-api/) — The Workflows API from Tin Computer — 25 operation(s) for workflows.
+- [Tin Computer Workspaces API](https://apis.io/apis/tin-computer/tin-computer-workspaces-api/) — The Workspaces API from Tin Computer — 6 operation(s) for workspaces.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tin Computer Domain Security](https://apis.io/security/tin-computer/tin-computer-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tin.computer/)
+- [API reference](https://app.tin.computer/docs)
+- [Pricing](https://tin.computer/plans)
+- [Blog](https://tin.computer/blog)
+- [Terms of service](https://tin.computer/legal/terms)
+- [Privacy policy](https://tin.computer/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 26.1** — emerging · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 40.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.0 |
+| Access clarity | 36.2 |
+
+**Agent readiness 34.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tin-computer/](https://apis.io/providers/tin-computer/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tin Computer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tin-computer/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
